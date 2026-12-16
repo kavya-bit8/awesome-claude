@@ -1,6 +1,6 @@
 # Awesome Claude
 
-HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explore **1501+ file-backed entries** with source links, setup instructions, and safety notes.
+HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explore **1502+ file-backed entries** with source links, setup instructions, and safety notes.
 
 [Browse MCP servers](https://heyclau.de/mcp) · [Search HeyClaude](https://heyclau.de/browse) · [Submit a resource](https://heyclau.de/submit) · [Jobs](https://heyclau.de/jobs) · [Advertise](https://heyclau.de/advertise)
 
@@ -19,7 +19,7 @@ HeyClaude is a curated directory of MCP servers, skills, hooks, and other resour
         </td>
 <td align="center" width="20%">
           <a href="#mcp-servers"><strong>🔌 MCP Servers</strong></a><br>
-          <code>559</code><br>
+          <code>560</code><br>
           <sub>Model Context Protocol servers and integrations.</sub>
         </td>
 <td align="center" width="20%">
@@ -243,7 +243,7 @@ packages use checksums and package trust metadata after review.
 - **[Web Async Agent Coordinator - Agents](https://heyclau.de/entry/agents/web-async-agent-coordinator)** - System-prompt agent that helps you drive Claude Code on the web: submitting long-running coding tasks to Anthropic's cloud, running independent sessions in parallel, linking GitHub repositories, tracking progress, and turning finished work into pull requests from the browser.
 - **[Zero Data Retention Compliance Agent](https://heyclau.de/entry/agents/zero-data-retention-compliance-agent)** - Community reusable agent prompt for mapping Claude Code deployments to zero data retention requirements using official ZDR docs: logging boundaries, MCP data flows, session storage, and compliance evidence checklists for security review.
 
-## 🔌 MCP Servers (559)
+## 🔌 MCP Servers (560)
 
 - **[Ableton MCP Extended](https://heyclau.de/entry/mcp/ableton-mcp-extended)** - Source-install MCP server for controlling Ableton Live from Claude, including session inspection, track and clip creation, MIDI note editing, tempo and transport control, browser item loading, arrangement workflows, device parameters, automation, external plugins, audio imports, and optional ElevenLabs.
 - **[ABMeter MCP Server](https://heyclau.de/entry/mcp/abmeter-mcp-server)** - ABMeter MCP exposes experimentation and analytics tooling over streamable HTTP for MCP clients.
@@ -376,8 +376,8 @@ packages use checksums and package trust metadata after review.
 - **[CLI for Microsoft 365 MCP Server](https://heyclau.de/entry/mcp/cli-microsoft365-mcp-server)** - MCP server for CLI for Microsoft 365 that lets Claude use natural language to search command docs and run Microsoft 365 management commands for Entra ID, SharePoint, Teams, Outlook, OneDrive, Planner, Power Platform, and more.
 - **[ClickHouse MCP Server for Claude](https://heyclau.de/entry/mcp/clickhouse-mcp-server)** - Connect Claude to ClickHouse for read-only SQL exploration, schema discovery, and safe analytics workflows.
 - **[Clickup MCP Server for Claude](https://heyclau.de/entry/mcp/clickup-mcp-server)** - Task management and project tracking with ClickUp integration
-- **[Cloudflare MCP Server - MCP Servers](https://heyclau.de/entry/mcp/cloudflare-mcp-server)** - Build applications, analyze traffic, and manage security settings through Cloudflare
-- **[Cloudinary MCP Server - MCP Servers](https://heyclau.de/entry/mcp/cloudinary-mcp-server)** - Upload, manage, transform, and analyze media assets in the cloud
+- **[Cloudflare MCP Server for Claude](https://heyclau.de/entry/mcp/cloudflare-mcp-server)** - Build applications, analyze traffic, and manage security settings through Cloudflare
+- **[Cloudinary MCP Server for Claude](https://heyclau.de/entry/mcp/cloudinary-mcp-server)** - Search, upload and transform media with Cloudinary’s hosted Asset Management MCP server
 - **[Clousd MCP Server](https://heyclau.de/entry/mcp/clousd-mcp-server)** - MCP server for Clousd cloud Android phones. An agent gives a phone a task in plain words and gets the answer with a step replay, or drives the screen itself with numbered screenshots, taps, swipes and typing.
 - **[CockroachDB Cloud MCP Server for Claude](https://heyclau.de/entry/mcp/cockroachdb-mcp-server)** - Manage CockroachDB Cloud clusters from Claude — list databases and tables, inspect schemas, run SELECT queries, explain query plans, monitor running queries, and optionally create tables and insert data — with the official CockroachDB Cloud MCP server.
 - **[CocoIndex Code](https://heyclau.de/entry/mcp/cocoindex-code)** - AST-based semantic code search over a local repository for coding agents: tree-sitter chunks, embeddings in a local sqlite-vec index from a local model or a cloud provider, and incremental re-indexing, as the ccc CLI and a stdio MCP server with one search tool.
@@ -604,6 +604,7 @@ packages use checksums and package trust metadata after review.
 - **[Memesio MCP Server](https://heyclau.de/entry/mcp/memesio-mcp-server)** - Memesio MCP Server is a hosted MCP endpoint for meme template discovery, captioned meme creation, share links, and AI-assisted meme generation. Public tools support anonymous/rate-limited usage, while optional developer or agent keys unlock higher-rate, premium, and AI-powered actions.
 - **[Memory Bank MCP Server](https://heyclau.de/entry/mcp/memory-bank-mcp-server)** - MCP server for remote project memory-bank management, with multi-project directories, file listing, read/write/update tools, and path isolation.
 - **[Memory MCP Server for Claude](https://heyclau.de/entry/mcp/memory-mcp-server)** - Official reference MCP server that gives Claude persistent memory through a local knowledge graph of entities, relations, and observations, stored in a file on your own machine.
+- **[Mercury MCP Server](https://heyclau.de/entry/mcp/mercury-mcp-server)** - Connect an AI assistant to Mercury to review account activity, find statements and organize business expenses. Write access can change records immediately or prepare payments and transfers for approval in Mercury.
 - **[Metabase MCP Server for Claude](https://heyclau.de/entry/mcp/metabase-mcp-server)** - Query and explore your Metabase instance from Claude — list dashboards and cards, retrieve and execute saved questions, run SQL queries, export large result sets, and search across all Metabase resources — with the Metabase MCP server optimized for 90% token reduction.
 - **[Metagraphed MCP Server for Claude](https://heyclau.de/entry/mcp/metagraphed-mcp)** - "Bittensor in a box" — a public Streamable-HTTP MCP server for Metagraphed, the open registry and chain-direct block explorer for Bittensor. Two endpoints: a 23-tool core profile for normal agent sessions and a 242-tool full catalog. No key, no account, no local install.
 - **[MetaMCP Gateway](https://heyclau.de/entry/mcp/metamcp-gateway)** - Docker-deployed MCP gateway that aggregates downstream MCP servers into namespaces, endpoints, SSE, Streamable HTTP, OpenAPI, auth, and rate limits.
@@ -662,7 +663,7 @@ packages use checksums and package trust metadata after review.
 - **[anymd](https://heyclau.de/entry/mcp/pdf-reader-mcp)** - Local MCP server and CLI, formerly PDF Reader MCP, that converts PDF, DOCX, PPTX, XLSX/CSV, EPUB, HTML and web URLs, images, and audio/video files into clean Markdown for Claude, with read, search, and inspect tools.
 - **[Peekaboo MCP Server](https://heyclau.de/entry/mcp/peekaboo-mcp-server)** - macOS automation MCP server and CLI from OpenClaw that gives AI agents screen capture, window/app discovery, UI element inspection, clicks, typing, scrolling, hotkeys, menu actions, dialog control, and optional AI visual analysis through local or hosted model providers.
 - **[Pentest AI MCP Server](https://heyclau.de/entry/mcp/pentest-ai-mcp-server)** - Offensive-security MCP server from pentest-ai that lets Claude list and run wrapped security tools, plan and install missing tools, launch authorized engagements, run web, recon, API, cloud, AD, credential, vulnerability, mobile, wireless, and LLM-red-team assessments, and retrieve findings, attack chains, reports.
-- **[Perplexity MCP Server for Claude](https://heyclau.de/entry/mcp/perplexity-mcp-server)** - Official Perplexity MCP server that connects Claude to the Perplexity Sonar API for real-time, web-grounded answers with citations, so responses can draw on current information beyond the model's training data.
+- **[Perplexity MCP Server for Claude](https://heyclau.de/entry/mcp/perplexity-mcp-server)** - Search the web, retrieve context and research questions with citations through the official Perplexity API MCP server.
 - **[pg-aiguide MCP Server](https://heyclau.de/entry/mcp/pg-aiguide-mcp-server)** - PostgreSQL documentation and best-practice MCP server from Timescale that gives Claude semantic and keyword search across PostgreSQL, TimescaleDB, and PostGIS docs.
 - **[Phronesis](https://heyclau.de/entry/mcp/phronesis-hermes)** - Decision-assurance layer for AI agents: returns calibrated Decision Assets and an auditable action boundary (approve / review / block / seek-evidence) plus a verifiable Decision Receipt before high-stakes actions. Advisory only — never transacts or modifies identity. MCP tools: health_check and bench_query.
 - **[Pinecone Developer MCP Server](https://heyclau.de/entry/mcp/pinecone-developer-mcp-server)** - Official Pinecone Developer MCP server that connects Claude and other MCP clients to Pinecone projects and documentation for index management, record upserts, semantic search, cascading multi-index search, reranking, and documentation lookup over integrated-inference indexes.
